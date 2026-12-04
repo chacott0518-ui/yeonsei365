@@ -271,16 +271,16 @@ export default function AbortionClient() {
             className="text-[18px] font-black tracking-tight text-[#1a1a1a] lg:text-[24px]"
             style={{ marginBottom: '8px', lineHeight: 1.4 }}
           >
-            임신중절수술 금액·방법·회복은 어디서 확인하나요?
+            임신중절수술은 어떤 확인과 상담을 거쳐 결정하나요?
           </h2>
           <p style={{ fontSize: '14px', color: C.ts, lineHeight: 2, letterSpacing: '-.01em', marginBottom: '14px' }}>
-            금액과 비용 포함 항목은{' '}
+            연세365산부인과의원에서는 임신테스트기 결과만으로 수술 가능 여부나 방법을 정하지 않습니다. 초음파로 임신 위치와 주수를 확인하고 병력·복용 중인 약·건강 상태와 필요한 검사 결과를 함께 살핍니다. 산부인과 전문의가 이를 바탕으로 가능한 수술적 방법과 마취, 당일 진행 가능 여부, 회복 중 주의할 증상을 설명합니다. 일정과 최종 비용은 진료 결과에 따라 달라질 수 있습니다. 금액과 비용 포함 항목은{' '}
             <Link href="/abortion/cost" style={{ color: C.p, fontWeight: 700, textDecoration: 'underline' }}>비용·금액 안내</Link>
             , 의료적 방법과 주의사항은{' '}
             <Link href="/abortion/method" style={{ color: C.p, fontWeight: 700, textDecoration: 'underline' }}>수술 방법 안내</Link>
             , 출혈·통증·일상 복귀는{' '}
             <Link href="/abortion/recovery" style={{ color: C.p, fontWeight: 700, textDecoration: 'underline' }}>회복·후관리 안내</Link>
-            에서 확인할 수 있습니다.             검사와 절차, 병원 선택, 법률, 후기와 준비사항은 아래 주제별 안내에서 확인할 수 있습니다.
+            에서 확인할 수 있습니다.
           </p>
           <figure style={{ margin: '8px 0 20px' }}>
             <Image
