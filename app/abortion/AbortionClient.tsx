@@ -240,7 +240,7 @@ export default function AbortionClient() {
             <div>
               <div style={{ color: 'rgba(255,255,255,.75)', fontSize: '11px', marginBottom: '4px' }}>8주 미만 기준</div>
               <div className="text-[44px] font-black leading-none text-[#FFD700] lg:text-[60px]">45</div>
-              <div style={{ color: 'rgba(255,255,255,.9)', fontSize: '13px', marginTop: '4px' }}>만원 (영양제 포함)</div>
+              <div style={{ color: 'rgba(255,255,255,.9)', fontSize: '13px', marginTop: '4px' }}>만원부터</div>
             </div>
             <div className="grid grid-cols-2 gap-1.5 lg:mt-3 lg:gap-2">
               {[['15분', '수술시간'], ['당일', '귀가가능'], ['의료법', '비밀보장'], ['1인실', '회복실']].map(([v, l]) => (
@@ -824,7 +824,7 @@ export default function AbortionClient() {
               </div>
             ))}
           </div>
-          <InfoBox type="amber">수술비·마취비·영양제·부가세 포함 최종 금액. 카드·현금 동일가.</InfoBox>
+          <InfoBox type="amber">주수별 비용의 포함 항목은 상담 시 확인합니다. 카드·현금 동일가.</InfoBox>
         </MobileAccordion>
 
         <MobileAccordion title="수술 방법 비교" icon="🔬">
